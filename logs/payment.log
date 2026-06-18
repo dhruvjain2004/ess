@@ -1,0 +1,828 @@
+2026-06-10 16:28:49,309 - WARNING -  * Debugger is active!
+2026-06-10 16:28:49,314 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:29:06,651 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\payment_routes.py', reloading
+2026-06-10 16:36:45,317 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-10 16:36:45,318 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 16:36:45,321 - INFO -  * Restarting with stat
+2026-06-10 16:36:46,418 - WARNING -  * Debugger is active!
+2026-06-10 16:36:46,424 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:36:56,407 - INFO - POST /api/payments Request: {'customer_id': 101, 'amount': 500, 'currency': 'USD', 'idempotency_key': 'TXN002'}
+2026-06-10 16:36:56,518 - INFO - Payment Created Successfully Reference=PAY1005
+2026-06-10 16:36:56,520 - INFO - 127.0.0.1 - - [10/Jun/2026 16:36:56] "[35m[1mPOST /api/payments HTTP/1.1[0m" 201 -
+2026-06-10 16:39:13,215 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\main.py', reloading
+2026-06-10 16:39:13,384 - INFO -  * Restarting with stat
+2026-06-10 16:39:14,780 - WARNING -  * Debugger is active!
+2026-06-10 16:39:14,785 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:39:54,467 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\main.py', reloading
+2026-06-10 16:39:54,621 - INFO -  * Restarting with stat
+2026-06-10 16:39:55,811 - WARNING -  * Debugger is active!
+2026-06-10 16:39:55,818 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:40:09,107 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\main.py', reloading
+2026-06-10 16:40:09,268 - INFO -  * Restarting with stat
+2026-06-10 16:40:10,482 - WARNING -  * Debugger is active!
+2026-06-10 16:40:10,487 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:41:06,627 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\auth.py', reloading
+2026-06-10 16:41:06,754 - INFO -  * Restarting with stat
+2026-06-10 16:41:08,273 - WARNING -  * Debugger is active!
+2026-06-10 16:41:08,284 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:42:04,001 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\auth.py', reloading
+2026-06-10 16:42:04,171 - INFO -  * Restarting with stat
+2026-06-10 16:42:05,793 - WARNING -  * Debugger is active!
+2026-06-10 16:42:05,798 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:42:24,188 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\main.py', reloading
+2026-06-10 16:42:24,406 - INFO -  * Restarting with stat
+2026-06-10 16:42:25,968 - WARNING -  * Debugger is active!
+2026-06-10 16:42:25,972 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:42:39,260 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\main.py', reloading
+2026-06-10 16:42:39,338 - INFO -  * Restarting with stat
+2026-06-10 16:42:40,463 - WARNING -  * Debugger is active!
+2026-06-10 16:42:40,468 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:42:45,247 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-10 16:42:45,247 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 16:42:45,249 - INFO -  * Restarting with stat
+2026-06-10 16:42:46,529 - WARNING -  * Debugger is active!
+2026-06-10 16:42:46,539 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:43:47,083 - INFO - 127.0.0.1 - - [10/Jun/2026 16:43:47] "POST /login HTTP/1.1" 200 -
+2026-06-10 16:45:17,495 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\payment_routes.py', reloading
+2026-06-10 16:45:17,644 - INFO -  * Restarting with stat
+2026-06-10 16:45:19,000 - WARNING -  * Debugger is active!
+2026-06-10 16:45:19,005 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:46:24,229 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\payment_routes.py', reloading
+2026-06-10 16:46:24,532 - INFO -  * Restarting with stat
+2026-06-10 16:46:25,988 - WARNING -  * Debugger is active!
+2026-06-10 16:46:26,001 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:58:26,871 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.163:5000
+2026-06-10 16:58:26,872 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 16:58:26,874 - INFO -  * Restarting with stat
+2026-06-10 16:58:28,288 - WARNING -  * Debugger is active!
+2026-06-10 16:58:28,294 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 16:58:50,937 - INFO - 127.0.0.1 - - [10/Jun/2026 16:58:50] "[31m[1mPOST /api/payments HTTP/1.1[0m" 401 -
+2026-06-10 19:54:51,620 - INFO - 127.0.0.1 - - [10/Jun/2026 19:54:51] "[31m[1mPOST /api/payments/all HTTP/1.1[0m" 405 -
+2026-06-10 19:55:26,487 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.163:5000
+2026-06-10 19:55:26,488 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 19:55:26,490 - INFO -  * Restarting with stat
+2026-06-10 19:55:29,696 - WARNING -  * Debugger is active!
+2026-06-10 19:55:29,703 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 19:56:34,355 - INFO - 127.0.0.1 - - [10/Jun/2026 19:56:34] "[31m[1mPOST /api/payments/all HTTP/1.1[0m" 405 -
+2026-06-10 19:56:58,969 - INFO - 127.0.0.1 - - [10/Jun/2026 19:56:58] "[31m[1mPOST /api/payments/all HTTP/1.1[0m" 405 -
+2026-06-10 19:57:24,721 - INFO - 127.0.0.1 - - [10/Jun/2026 19:57:24] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 19:58:02,195 - INFO - 127.0.0.1 - - [10/Jun/2026 19:58:02] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 20:01:49,128 - INFO - 127.0.0.1 - - [10/Jun/2026 20:01:49] "POST /login HTTP/1.1" 200 -
+2026-06-10 20:02:39,964 - INFO - 127.0.0.1 - - [10/Jun/2026 20:02:39] "GET /api/payments/all HTTP/1.1" 200 -
+2026-06-10 22:34:02,734 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\main.py', reloading
+2026-06-10 22:34:02,865 - INFO -  * Restarting with stat
+2026-06-10 22:40:36,295 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.170:5000
+2026-06-10 22:40:36,296 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 22:40:36,297 - INFO -  * Restarting with stat
+2026-06-10 22:40:37,908 - WARNING -  * Debugger is active!
+2026-06-10 22:40:37,913 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 22:40:47,927 - INFO - 127.0.0.1 - - [10/Jun/2026 22:40:47] "[31m[1mGET /api/payments/spec/1 HTTP/1.1[0m" 401 -
+2026-06-10 22:40:59,384 - INFO - 127.0.0.1 - - [10/Jun/2026 22:40:59] "[31m[1mGET /api/payments/spec/1 HTTP/1.1[0m" 401 -
+2026-06-10 22:41:07,533 - INFO - 127.0.0.1 - - [10/Jun/2026 22:41:07] "POST /login HTTP/1.1" 200 -
+2026-06-10 22:41:26,364 - INFO - 127.0.0.1 - - [10/Jun/2026 22:41:26] "GET /api/payments/spec/1 HTTP/1.1" 200 -
+2026-06-10 22:42:29,149 - INFO - 127.0.0.1 - - [10/Jun/2026 22:42:29] "[31m[1mPUT /api/payments/spec/1 HTTP/1.1[0m" 415 -
+2026-06-10 22:42:41,685 - INFO - 127.0.0.1 - - [10/Jun/2026 22:42:41] "[31m[1mPUT /api/payments/spec/1 HTTP/1.1[0m" 415 -
+2026-06-10 22:43:57,973 - INFO - 127.0.0.1 - - [10/Jun/2026 22:43:57] "PUT /api/payments/spec/1 HTTP/1.1" 200 -
+2026-06-10 22:44:19,140 - INFO - 127.0.0.1 - - [10/Jun/2026 22:44:19] "GET /api/payments/spec/1 HTTP/1.1" 200 -
+2026-06-10 22:45:17,344 - INFO - 127.0.0.1 - - [10/Jun/2026 22:45:17] "DELETE /api/payments/spec/1 HTTP/1.1" 200 -
+2026-06-10 22:48:47,924 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\wsgi.py', reloading
+2026-06-10 22:48:48,026 - INFO -  * Restarting with stat
+2026-06-10 22:48:50,614 - WARNING -  * Debugger is active!
+2026-06-10 22:48:50,620 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 22:50:15,764 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.170:5000
+2026-06-10 22:50:15,765 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 22:50:15,767 - INFO -  * Restarting with stat
+2026-06-10 22:50:17,400 - WARNING -  * Debugger is active!
+2026-06-10 22:50:17,405 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 22:50:38,109 - INFO - 127.0.0.1 - - [10/Jun/2026 22:50:38] "GET / HTTP/1.1" 200 -
+2026-06-10 22:51:03,847 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-10 22:51:03,847 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 22:51:19,892 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-10 22:51:19,893 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 22:53:58,558 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\main.py', reloading
+2026-06-10 22:53:58,669 - INFO -  * Restarting with stat
+2026-06-10 22:54:01,672 - WARNING -  * Debugger is active!
+2026-06-10 22:54:01,677 - INFO -  * Debugger PIN: 139-531-075
+2026-06-10 23:02:17,229 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.170:5000
+2026-06-10 23:02:17,230 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 23:02:17,232 - INFO -  * Restarting with stat
+2026-06-10 23:02:18,552 - WARNING -  * Debugger is active!
+2026-06-10 23:02:18,557 - INFO -  * Debugger PIN: 913-520-686
+2026-06-10 23:02:31,256 - INFO - 127.0.0.1 - - [10/Jun/2026 23:02:31] "GET / HTTP/1.1" 200 -
+2026-06-10 23:02:32,198 - INFO - 127.0.0.1 - - [10/Jun/2026 23:02:32] "GET / HTTP/1.1" 200 -
+2026-06-10 23:02:32,945 - INFO - 127.0.0.1 - - [10/Jun/2026 23:02:32] "GET / HTTP/1.1" 200 -
+2026-06-10 23:02:33,151 - INFO - 127.0.0.1 - - [10/Jun/2026 23:02:33] "GET / HTTP/1.1" 200 -
+2026-06-10 23:02:44,812 - INFO - 127.0.0.1 - - [10/Jun/2026 23:02:44] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 23:03:01,633 - INFO - 127.0.0.1 - - [10/Jun/2026 23:03:01] "[31m[1mPOST /api/payments/all HTTP/1.1[0m" 405 -
+2026-06-10 23:03:10,337 - INFO - 127.0.0.1 - - [10/Jun/2026 23:03:10] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 23:03:16,041 - INFO - 127.0.0.1 - - [10/Jun/2026 23:03:16] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 23:03:18,006 - INFO - 127.0.0.1 - - [10/Jun/2026 23:03:18] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 23:03:18,678 - INFO - 127.0.0.1 - - [10/Jun/2026 23:03:18] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 23:03:18,816 - INFO - 127.0.0.1 - - [10/Jun/2026 23:03:18] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 23:03:19,027 - INFO - 127.0.0.1 - - [10/Jun/2026 23:03:19] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 23:05:28,127 - INFO - 127.0.0.1 - - [10/Jun/2026 23:05:28] "[31m[1mPOST /login HTTP/1.1[0m" 415 -
+2026-06-10 23:05:45,675 - INFO - 127.0.0.1 - - [10/Jun/2026 23:05:45] "POST /login HTTP/1.1" 200 -
+2026-06-10 23:12:33,829 - INFO - POST /api/payments Request: {'customer_id': 102, 'amount': 5400, 'currency': 'INR', 'idempotency_key': 'TXN003'}
+2026-06-10 23:12:33,957 - INFO - Payment Created Successfully Reference=PAY1006
+2026-06-10 23:12:33,959 - INFO - 127.0.0.1 - - [10/Jun/2026 23:12:33] "[35m[1mPOST /api/payments HTTP/1.1[0m" 201 -
+2026-06-10 23:15:25,600 - INFO - 127.0.0.1 - - [10/Jun/2026 23:15:25] "[31m[1mDELETE /api/payments/spec/3 HTTP/1.1[0m" 401 -
+2026-06-10 23:15:58,105 - INFO - 127.0.0.1 - - [10/Jun/2026 23:15:58] "DELETE /api/payments/spec/3 HTTP/1.1" 200 -
+2026-06-10 23:16:56,806 - INFO - POST /api/payments Request: {'customer_id': 103, 'amount': 9400, 'currency': 'INR', 'idempotency_key': 'TXN003'}
+2026-06-10 23:16:56,871 - WARNING - Duplicate Payment Attempt: TXN003
+2026-06-10 23:16:56,873 - INFO - 127.0.0.1 - - [10/Jun/2026 23:16:56] "[31m[1mPOST /api/payments HTTP/1.1[0m" 409 -
+2026-06-10 23:17:36,600 - INFO - 127.0.0.1 - - [10/Jun/2026 23:17:36] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 401 -
+2026-06-10 23:17:51,403 - INFO - 127.0.0.1 - - [10/Jun/2026 23:17:51] "GET /api/payments/all HTTP/1.1" 200 -
+2026-06-10 23:33:18,598 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.170:5000
+2026-06-10 23:33:18,599 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-10 23:33:18,600 - INFO -  * Restarting with stat
+2026-06-10 23:33:19,516 - WARNING -  * Debugger is active!
+2026-06-10 23:33:19,521 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 12:00:18,030 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.42:5000
+2026-06-11 12:00:18,031 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-11 12:00:18,033 - INFO -  * Restarting with stat
+2026-06-11 12:00:21,588 - WARNING -  * Debugger is active!
+2026-06-11 12:00:21,593 - INFO -  * Debugger PIN: 139-531-075
+2026-06-11 12:00:22,932 - INFO - 127.0.0.1 - - [11/Jun/2026 12:00:22] "POST /login HTTP/1.1" 200 -
+2026-06-11 12:23:38,715 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.42:5000
+2026-06-11 12:23:38,715 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-11 12:23:38,717 - INFO -  * Restarting with stat
+2026-06-11 12:23:40,122 - WARNING -  * Debugger is active!
+2026-06-11 12:23:40,128 - INFO -  * Debugger PIN: 139-531-075
+2026-06-11 12:23:51,508 - INFO - 127.0.0.1 - - [11/Jun/2026 12:23:51] "POST /login HTTP/1.1" 200 -
+2026-06-11 12:27:46,137 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\auth.py', reloading
+2026-06-11 12:27:46,258 - INFO -  * Restarting with stat
+2026-06-11 12:27:48,606 - WARNING -  * Debugger is active!
+2026-06-11 12:27:48,611 - INFO -  * Debugger PIN: 139-531-075
+2026-06-11 14:08:54,228 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.42:5000
+2026-06-11 14:08:54,229 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-11 14:08:54,235 - INFO -  * Restarting with stat
+2026-06-11 14:08:55,806 - WARNING -  * Debugger is active!
+2026-06-11 14:08:55,815 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 15:32:12,329 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.42:5000
+2026-06-11 15:32:12,330 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-11 15:32:12,332 - INFO -  * Restarting with stat
+2026-06-11 15:32:13,351 - WARNING -  * Debugger is active!
+2026-06-11 15:32:13,356 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 15:51:37,239 - INFO - 127.0.0.1 - - [11/Jun/2026 15:51:37] "[33mGET /LOGIN HTTP/1.1[0m" 404 -
+2026-06-11 15:51:37,379 - INFO - 127.0.0.1 - - [11/Jun/2026 15:51:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-11 15:51:52,738 - INFO - 127.0.0.1 - - [11/Jun/2026 15:51:52] "[33mPOST /LOGIN HTTP/1.1[0m" 404 -
+2026-06-11 15:52:21,969 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.42:5000
+2026-06-11 15:52:21,970 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-11 15:52:21,971 - INFO -  * Restarting with stat
+2026-06-11 15:52:23,046 - WARNING -  * Debugger is active!
+2026-06-11 15:52:23,051 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 15:52:25,848 - INFO - 127.0.0.1 - - [11/Jun/2026 15:52:25] "[33mPOST /LOGIN HTTP/1.1[0m" 404 -
+2026-06-11 15:52:31,301 - INFO - 127.0.0.1 - - [11/Jun/2026 15:52:31] "[33mPOST /LOGIN HTTP/1.1[0m" 404 -
+2026-06-11 15:57:57,128 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\auth.py', reloading
+2026-06-11 15:57:57,492 - INFO -  * Restarting with stat
+2026-06-11 15:57:58,609 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.42:5000
+2026-06-11 15:57:58,610 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-11 15:57:58,613 - INFO -  * Restarting with stat
+2026-06-11 15:57:59,532 - WARNING -  * Debugger is active!
+2026-06-11 15:57:59,540 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 15:57:59,584 - WARNING -  * Debugger is active!
+2026-06-11 15:57:59,590 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 15:58:07,903 - INFO - 127.0.0.1 - - [11/Jun/2026 15:58:07] "POST /login HTTP/1.1" 200 -
+2026-06-11 15:59:13,451 - INFO - 127.0.0.1 - - [11/Jun/2026 15:59:13] "[31m[1mGET /api/payments/all HTTP/1.1[0m" 422 -
+2026-06-11 15:59:51,273 - INFO - 127.0.0.1 - - [11/Jun/2026 15:59:51] "GET /api/payments/all HTTP/1.1" 200 -
+2026-06-11 16:00:07,345 - INFO - 127.0.0.1 - - [11/Jun/2026 16:00:07] "[31m[1mDELETE /api/payments/spec/4 HTTP/1.1[0m" 422 -
+2026-06-11 16:00:26,866 - INFO - 127.0.0.1 - - [11/Jun/2026 16:00:26] "DELETE /api/payments/spec/4 HTTP/1.1" 200 -
+2026-06-11 16:00:31,891 - INFO - 127.0.0.1 - - [11/Jun/2026 16:00:31] "DELETE /api/payments/spec/5 HTTP/1.1" 200 -
+2026-06-11 16:00:36,513 - INFO - 127.0.0.1 - - [11/Jun/2026 16:00:36] "DELETE /api/payments/spec/6 HTTP/1.1" 200 -
+2026-06-11 16:01:48,994 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\payment_routes.py', reloading
+2026-06-11 16:01:49,196 - INFO -  * Restarting with stat
+2026-06-11 16:01:58,124 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.42:5000
+2026-06-11 16:01:58,124 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-11 16:01:58,126 - INFO -  * Restarting with stat
+2026-06-11 16:01:59,180 - WARNING -  * Debugger is active!
+2026-06-11 16:01:59,185 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:02:16,730 - INFO - 127.0.0.1 - - [11/Jun/2026 16:02:16] "[31m[1mDELETE /api/payments/spec/6 HTTP/1.1[0m" 401 -
+2026-06-11 16:02:55,457 - INFO - 127.0.0.1 - - [11/Jun/2026 16:02:55] "GET /api/payments/all HTTP/1.1" 200 -
+2026-06-11 16:03:16,312 - INFO - 127.0.0.1 - - [11/Jun/2026 16:03:16] "[33mGET /api/payments/spec/1 HTTP/1.1[0m" 404 -
+2026-06-11 16:08:07,848 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\payment_routes.py', reloading
+2026-06-11 16:08:07,949 - INFO -  * Restarting with stat
+2026-06-11 16:08:09,976 - WARNING -  * Debugger is active!
+2026-06-11 16:08:10,002 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:10:13,173 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:10:13,329 - INFO -  * Restarting with stat
+2026-06-11 16:10:14,623 - WARNING -  * Debugger is active!
+2026-06-11 16:10:14,628 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:10:37,643 - INFO - 127.0.0.1 - - [11/Jun/2026 16:10:37] "[31m[1mPOST /api/payments HTTP/1.1[0m" 422 -
+2026-06-11 16:10:43,762 - INFO - 127.0.0.1 - - [11/Jun/2026 16:10:43] "POST /login HTTP/1.1" 200 -
+2026-06-11 16:11:12,322 - INFO - POST /api/payments Request: {'customer_id': 103, 'amount': 9400, 'currency': 'INR', 'idempotency_key': 'TXN003'}
+2026-06-11 16:11:12,415 - INFO - Payment Created Successfully Reference=PAY1007
+2026-06-11 16:11:12,416 - INFO - 127.0.0.1 - - [11/Jun/2026 16:11:12] "[35m[1mPOST /api/payments HTTP/1.1[0m" 201 -
+2026-06-11 16:11:50,574 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:11:51,282 - INFO -  * Restarting with stat
+2026-06-11 16:11:53,263 - WARNING -  * Debugger is active!
+2026-06-11 16:11:53,268 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:13:28,020 - INFO - POST /api/payments Request: {'customer_id': 103, 'amount': 9400, 'currency': 'INR', 'idempotency_key': 'TXN004'}
+2026-06-11 16:13:28,120 - INFO - Payment Created Successfully Reference=PAY1008
+2026-06-11 16:13:28,123 - INFO - 127.0.0.1 - - [11/Jun/2026 16:13:28] "[35m[1mPOST /api/payments HTTP/1.1[0m" 201 -
+2026-06-11 16:16:08,570 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:16:08,703 - INFO -  * Restarting with stat
+2026-06-11 16:16:09,886 - WARNING -  * Debugger is active!
+2026-06-11 16:16:09,891 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:17:10,460 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:17:10,559 - INFO -  * Restarting with stat
+2026-06-11 16:17:12,584 - WARNING -  * Debugger is active!
+2026-06-11 16:17:12,589 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:17:21,701 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:17:21,809 - INFO -  * Restarting with stat
+2026-06-11 16:17:23,000 - WARNING -  * Debugger is active!
+2026-06-11 16:17:23,006 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:17:41,199 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:17:41,292 - INFO -  * Restarting with stat
+2026-06-11 16:17:44,307 - WARNING -  * Debugger is active!
+2026-06-11 16:17:44,312 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:17:55,444 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:17:55,548 - INFO -  * Restarting with stat
+2026-06-11 16:17:56,835 - WARNING -  * Debugger is active!
+2026-06-11 16:17:56,843 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:19:08,618 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:19:08,828 - INFO -  * Restarting with stat
+2026-06-11 16:19:11,841 - WARNING -  * Debugger is active!
+2026-06-11 16:19:11,846 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:19:55,284 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:19:55,506 - INFO -  * Restarting with stat
+2026-06-11 16:19:56,711 - WARNING -  * Debugger is active!
+2026-06-11 16:19:56,716 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:20:35,081 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:20:35,243 - INFO -  * Restarting with stat
+2026-06-11 16:20:37,296 - WARNING -  * Debugger is active!
+2026-06-11 16:20:37,301 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:23:22,792 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:23:23,041 - INFO -  * Restarting with stat
+2026-06-11 16:23:24,485 - WARNING -  * Debugger is active!
+2026-06-11 16:23:24,493 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:24:27,444 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:24:27,824 - INFO -  * Restarting with stat
+2026-06-11 16:24:30,956 - WARNING -  * Debugger is active!
+2026-06-11 16:24:30,960 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:24:59,255 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:24:59,360 - INFO -  * Restarting with stat
+2026-06-11 16:25:00,659 - WARNING -  * Debugger is active!
+2026-06-11 16:25:00,664 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:26:06,255 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:26:06,341 - INFO -  * Restarting with stat
+2026-06-11 16:26:08,297 - WARNING -  * Debugger is active!
+2026-06-11 16:26:08,302 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:26:34,560 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:26:34,667 - INFO -  * Restarting with stat
+2026-06-11 16:26:35,899 - WARNING -  * Debugger is active!
+2026-06-11 16:26:35,904 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:29:00,426 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:29:00,555 - INFO -  * Restarting with stat
+2026-06-11 16:29:02,572 - WARNING -  * Debugger is active!
+2026-06-11 16:29:02,577 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:29:10,680 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:29:10,780 - INFO -  * Restarting with stat
+2026-06-11 16:29:12,126 - WARNING -  * Debugger is active!
+2026-06-11 16:29:12,131 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:29:47,482 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:29:47,605 - INFO -  * Restarting with stat
+2026-06-11 16:29:49,706 - WARNING -  * Debugger is active!
+2026-06-11 16:29:49,711 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:30:06,931 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:30:07,034 - INFO -  * Restarting with stat
+2026-06-11 16:30:08,398 - WARNING -  * Debugger is active!
+2026-06-11 16:30:08,404 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:30:19,547 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:30:20,709 - INFO -  * Restarting with stat
+2026-06-11 16:30:22,684 - WARNING -  * Debugger is active!
+2026-06-11 16:30:22,689 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:31:50,626 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:31:50,723 - INFO -  * Restarting with stat
+2026-06-11 16:31:52,023 - WARNING -  * Debugger is active!
+2026-06-11 16:31:52,029 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:33:39,155 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:33:39,935 - INFO -  * Restarting with stat
+2026-06-11 16:33:43,301 - WARNING -  * Debugger is active!
+2026-06-11 16:33:43,306 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:34:17,728 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:34:17,826 - INFO -  * Restarting with stat
+2026-06-11 16:34:19,370 - WARNING -  * Debugger is active!
+2026-06-11 16:34:19,376 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:34:43,647 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:34:43,843 - INFO -  * Restarting with stat
+2026-06-11 16:34:47,174 - WARNING -  * Debugger is active!
+2026-06-11 16:34:47,183 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:37:40,060 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test2.py', reloading
+2026-06-11 16:37:40,167 - INFO -  * Restarting with stat
+2026-06-11 16:37:42,175 - WARNING -  * Debugger is active!
+2026-06-11 16:37:42,181 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:37:52,317 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test2.py', reloading
+2026-06-11 16:37:52,414 - INFO -  * Restarting with stat
+2026-06-11 16:37:53,565 - WARNING -  * Debugger is active!
+2026-06-11 16:37:53,577 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:38:13,792 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test2.py', reloading
+2026-06-11 16:38:14,115 - INFO -  * Restarting with stat
+2026-06-11 16:38:17,336 - WARNING -  * Debugger is active!
+2026-06-11 16:38:17,341 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:40:06,509 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:40:06,626 - INFO -  * Restarting with stat
+2026-06-11 16:40:07,968 - WARNING -  * Debugger is active!
+2026-06-11 16:40:07,973 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:41:11,628 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:41:11,836 - INFO -  * Restarting with stat
+2026-06-11 16:41:13,945 - WARNING -  * Debugger is active!
+2026-06-11 16:41:13,951 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:41:28,112 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:41:28,256 - INFO -  * Restarting with stat
+2026-06-11 16:41:29,569 - WARNING -  * Debugger is active!
+2026-06-11 16:41:29,575 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:41:43,743 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:41:43,945 - INFO -  * Restarting with stat
+2026-06-11 16:41:47,102 - WARNING -  * Debugger is active!
+2026-06-11 16:41:47,107 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:43:16,024 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:43:16,202 - INFO -  * Restarting with stat
+2026-06-11 16:43:17,568 - WARNING -  * Debugger is active!
+2026-06-11 16:43:17,573 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:43:29,757 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:43:29,967 - INFO -  * Restarting with stat
+2026-06-11 16:43:33,066 - WARNING -  * Debugger is active!
+2026-06-11 16:43:33,073 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:44:20,628 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:44:20,752 - INFO -  * Restarting with stat
+2026-06-11 16:44:21,976 - WARNING -  * Debugger is active!
+2026-06-11 16:44:21,981 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:47:42,307 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:47:42,487 - INFO -  * Restarting with stat
+2026-06-11 16:47:44,515 - WARNING -  * Debugger is active!
+2026-06-11 16:47:44,520 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:47:55,695 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:47:55,789 - INFO -  * Restarting with stat
+2026-06-11 16:47:56,959 - WARNING -  * Debugger is active!
+2026-06-11 16:47:56,964 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:48:16,314 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:48:16,404 - INFO -  * Restarting with stat
+2026-06-11 16:48:18,544 - WARNING -  * Debugger is active!
+2026-06-11 16:48:18,551 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:51:23,303 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:51:23,394 - INFO -  * Restarting with stat
+2026-06-11 16:51:24,641 - WARNING -  * Debugger is active!
+2026-06-11 16:51:24,646 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:52:33,316 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:52:33,427 - INFO -  * Restarting with stat
+2026-06-11 16:52:35,472 - WARNING -  * Debugger is active!
+2026-06-11 16:52:35,478 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:53:06,792 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:53:06,900 - INFO -  * Restarting with stat
+2026-06-11 16:53:08,098 - WARNING -  * Debugger is active!
+2026-06-11 16:53:08,103 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:53:42,450 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:53:42,591 - INFO -  * Restarting with stat
+2026-06-11 16:53:44,658 - WARNING -  * Debugger is active!
+2026-06-11 16:53:44,664 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:54:52,376 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:54:52,635 - INFO -  * Restarting with stat
+2026-06-11 16:54:54,012 - WARNING -  * Debugger is active!
+2026-06-11 16:54:54,019 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:55:05,182 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:55:05,286 - INFO -  * Restarting with stat
+2026-06-11 16:55:07,431 - WARNING -  * Debugger is active!
+2026-06-11 16:55:07,436 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:55:28,662 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:55:28,771 - INFO -  * Restarting with stat
+2026-06-11 16:55:29,917 - WARNING -  * Debugger is active!
+2026-06-11 16:55:29,922 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:56:14,448 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:56:14,557 - INFO -  * Restarting with stat
+2026-06-11 16:56:16,585 - WARNING -  * Debugger is active!
+2026-06-11 16:56:16,590 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:56:47,931 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:56:48,042 - INFO -  * Restarting with stat
+2026-06-11 16:56:49,320 - WARNING -  * Debugger is active!
+2026-06-11 16:56:49,325 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:57:32,864 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:57:32,963 - INFO -  * Restarting with stat
+2026-06-11 16:57:35,036 - WARNING -  * Debugger is active!
+2026-06-11 16:57:35,041 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:57:40,118 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:57:40,220 - INFO -  * Restarting with stat
+2026-06-11 16:57:41,449 - WARNING -  * Debugger is active!
+2026-06-11 16:57:41,454 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:57:57,636 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:57:57,828 - INFO -  * Restarting with stat
+2026-06-11 16:57:59,844 - WARNING -  * Debugger is active!
+2026-06-11 16:57:59,849 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 16:58:38,238 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 16:58:38,337 - INFO -  * Restarting with stat
+2026-06-11 16:58:39,550 - WARNING -  * Debugger is active!
+2026-06-11 16:58:39,556 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:00:41,981 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:00:42,100 - INFO -  * Restarting with stat
+2026-06-11 17:00:45,062 - WARNING -  * Debugger is active!
+2026-06-11 17:00:45,067 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:03:00,324 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:03:00,505 - INFO -  * Restarting with stat
+2026-06-11 17:03:01,810 - WARNING -  * Debugger is active!
+2026-06-11 17:03:01,816 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:03:47,290 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:03:47,482 - INFO -  * Restarting with stat
+2026-06-11 17:03:49,348 - WARNING -  * Debugger is active!
+2026-06-11 17:03:49,353 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:06:49,086 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:06:49,722 - INFO -  * Restarting with stat
+2026-06-11 17:06:50,959 - WARNING -  * Debugger is active!
+2026-06-11 17:06:50,964 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:08:28,913 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:08:29,093 - INFO -  * Restarting with stat
+2026-06-11 17:08:32,148 - WARNING -  * Debugger is active!
+2026-06-11 17:08:32,152 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:10:11,195 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:10:11,310 - INFO -  * Restarting with stat
+2026-06-11 17:10:12,598 - WARNING -  * Debugger is active!
+2026-06-11 17:10:12,604 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:10:18,694 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:10:18,912 - INFO -  * Restarting with stat
+2026-06-11 17:10:21,987 - WARNING -  * Debugger is active!
+2026-06-11 17:10:21,992 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:10:38,175 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:10:38,313 - INFO -  * Restarting with stat
+2026-06-11 17:10:39,554 - WARNING -  * Debugger is active!
+2026-06-11 17:10:39,562 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:11:21,970 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:11:22,542 - INFO -  * Restarting with stat
+2026-06-11 17:11:25,786 - WARNING -  * Debugger is active!
+2026-06-11 17:11:25,791 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:12:22,308 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:12:22,613 - INFO -  * Restarting with stat
+2026-06-11 17:12:23,895 - WARNING -  * Debugger is active!
+2026-06-11 17:12:23,903 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:13:34,664 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test2.py', reloading
+2026-06-11 17:13:34,952 - INFO -  * Restarting with stat
+2026-06-11 17:13:38,125 - WARNING -  * Debugger is active!
+2026-06-11 17:13:38,132 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:13:59,355 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:13:59,472 - INFO -  * Restarting with stat
+2026-06-11 17:14:00,785 - WARNING -  * Debugger is active!
+2026-06-11 17:14:00,793 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:14:15,982 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:14:16,116 - INFO -  * Restarting with stat
+2026-06-11 17:14:19,252 - WARNING -  * Debugger is active!
+2026-06-11 17:14:19,257 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:15:03,742 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:15:03,918 - INFO -  * Restarting with stat
+2026-06-11 17:15:05,197 - WARNING -  * Debugger is active!
+2026-06-11 17:15:05,204 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:15:29,455 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:15:29,611 - INFO -  * Restarting with stat
+2026-06-11 17:15:31,550 - WARNING -  * Debugger is active!
+2026-06-11 17:15:31,556 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:16:58,361 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:16:58,464 - INFO -  * Restarting with stat
+2026-06-11 17:16:59,754 - WARNING -  * Debugger is active!
+2026-06-11 17:16:59,759 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:17:41,154 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:17:41,242 - INFO -  * Restarting with stat
+2026-06-11 17:17:43,334 - WARNING -  * Debugger is active!
+2026-06-11 17:17:43,339 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:18:14,716 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:18:15,008 - INFO -  * Restarting with stat
+2026-06-11 17:18:16,284 - WARNING -  * Debugger is active!
+2026-06-11 17:18:16,292 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:18:31,462 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:18:31,652 - INFO -  * Restarting with stat
+2026-06-11 17:18:34,694 - WARNING -  * Debugger is active!
+2026-06-11 17:18:34,699 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:18:54,921 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:18:55,119 - INFO -  * Restarting with stat
+2026-06-11 17:18:56,500 - WARNING -  * Debugger is active!
+2026-06-11 17:18:56,505 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:19:06,618 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:19:06,732 - INFO -  * Restarting with stat
+2026-06-11 17:19:08,817 - WARNING -  * Debugger is active!
+2026-06-11 17:19:08,823 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:19:31,064 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:19:31,231 - INFO -  * Restarting with stat
+2026-06-11 17:19:32,437 - WARNING -  * Debugger is active!
+2026-06-11 17:19:32,443 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:21:00,400 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:21:00,610 - INFO -  * Restarting with stat
+2026-06-11 17:21:03,614 - WARNING -  * Debugger is active!
+2026-06-11 17:21:03,620 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:21:16,772 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:21:16,920 - INFO -  * Restarting with stat
+2026-06-11 17:21:18,209 - WARNING -  * Debugger is active!
+2026-06-11 17:21:18,214 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:21:51,608 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:21:52,269 - INFO -  * Restarting with stat
+2026-06-11 17:21:55,302 - WARNING -  * Debugger is active!
+2026-06-11 17:21:55,307 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:21:58,367 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:21:58,465 - INFO -  * Restarting with stat
+2026-06-11 17:21:59,825 - WARNING -  * Debugger is active!
+2026-06-11 17:21:59,830 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:22:42,247 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:22:42,690 - INFO -  * Restarting with stat
+2026-06-11 17:22:45,842 - WARNING -  * Debugger is active!
+2026-06-11 17:22:45,847 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:23:21,232 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:23:21,483 - INFO -  * Restarting with stat
+2026-06-11 17:23:22,879 - WARNING -  * Debugger is active!
+2026-06-11 17:23:22,885 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:23:28,975 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:23:29,156 - INFO -  * Restarting with stat
+2026-06-11 17:23:32,273 - WARNING -  * Debugger is active!
+2026-06-11 17:23:32,278 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:23:56,586 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:23:56,721 - INFO -  * Restarting with stat
+2026-06-11 17:23:58,055 - WARNING -  * Debugger is active!
+2026-06-11 17:23:58,060 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:24:41,506 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:24:41,621 - INFO -  * Restarting with stat
+2026-06-11 17:24:43,784 - WARNING -  * Debugger is active!
+2026-06-11 17:24:43,789 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:26:12,601 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:26:12,739 - INFO -  * Restarting with stat
+2026-06-11 17:26:14,038 - WARNING -  * Debugger is active!
+2026-06-11 17:26:14,043 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:27:11,725 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:27:12,086 - INFO -  * Restarting with stat
+2026-06-11 17:27:15,212 - WARNING -  * Debugger is active!
+2026-06-11 17:27:15,217 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:27:25,346 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:27:25,521 - INFO -  * Restarting with stat
+2026-06-11 17:27:26,926 - WARNING -  * Debugger is active!
+2026-06-11 17:27:26,931 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:27:51,219 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:27:51,320 - INFO -  * Restarting with stat
+2026-06-11 17:27:53,392 - WARNING -  * Debugger is active!
+2026-06-11 17:27:53,396 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:28:48,931 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:28:49,115 - INFO -  * Restarting with stat
+2026-06-11 17:28:50,516 - WARNING -  * Debugger is active!
+2026-06-11 17:28:50,521 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:28:56,614 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:28:56,902 - INFO -  * Restarting with stat
+2026-06-11 17:29:00,029 - WARNING -  * Debugger is active!
+2026-06-11 17:29:00,035 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:30:10,681 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:30:10,791 - INFO -  * Restarting with stat
+2026-06-11 17:30:12,151 - WARNING -  * Debugger is active!
+2026-06-11 17:30:12,156 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:30:23,283 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:30:23,384 - INFO -  * Restarting with stat
+2026-06-11 17:30:25,398 - WARNING -  * Debugger is active!
+2026-06-11 17:30:25,403 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:30:57,726 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:30:57,879 - INFO -  * Restarting with stat
+2026-06-11 17:30:59,154 - WARNING -  * Debugger is active!
+2026-06-11 17:30:59,159 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:31:27,445 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:31:27,544 - INFO -  * Restarting with stat
+2026-06-11 17:31:29,708 - WARNING -  * Debugger is active!
+2026-06-11 17:31:29,713 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:33:36,929 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:33:37,106 - INFO -  * Restarting with stat
+2026-06-11 17:33:38,404 - WARNING -  * Debugger is active!
+2026-06-11 17:33:38,409 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:34:16,802 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:34:16,908 - INFO -  * Restarting with stat
+2026-06-11 17:34:19,007 - WARNING -  * Debugger is active!
+2026-06-11 17:34:19,013 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:36:00,984 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:36:01,076 - INFO -  * Restarting with stat
+2026-06-11 17:36:02,344 - WARNING -  * Debugger is active!
+2026-06-11 17:36:02,348 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:36:07,429 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:36:07,539 - INFO -  * Restarting with stat
+2026-06-11 17:36:09,547 - WARNING -  * Debugger is active!
+2026-06-11 17:36:09,553 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:36:36,872 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:36:36,994 - INFO -  * Restarting with stat
+2026-06-11 17:36:38,227 - WARNING -  * Debugger is active!
+2026-06-11 17:36:38,233 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:37:50,114 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:37:50,194 - INFO -  * Restarting with stat
+2026-06-11 17:37:52,224 - WARNING -  * Debugger is active!
+2026-06-11 17:37:52,229 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:38:33,677 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:38:33,778 - INFO -  * Restarting with stat
+2026-06-11 17:38:35,078 - WARNING -  * Debugger is active!
+2026-06-11 17:38:35,083 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:39:20,278 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:39:20,372 - INFO -  * Restarting with stat
+2026-06-11 17:39:22,490 - WARNING -  * Debugger is active!
+2026-06-11 17:39:22,496 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:40:58,434 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:40:58,576 - INFO -  * Restarting with stat
+2026-06-11 17:41:00,103 - WARNING -  * Debugger is active!
+2026-06-11 17:41:00,108 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:41:07,204 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:41:07,302 - INFO -  * Restarting with stat
+2026-06-11 17:41:09,427 - WARNING -  * Debugger is active!
+2026-06-11 17:41:09,431 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:42:01,956 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:42:02,244 - INFO -  * Restarting with stat
+2026-06-11 17:42:04,014 - WARNING -  * Debugger is active!
+2026-06-11 17:42:04,022 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:42:17,173 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:42:17,279 - INFO -  * Restarting with stat
+2026-06-11 17:42:19,359 - WARNING -  * Debugger is active!
+2026-06-11 17:42:19,364 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:43:02,765 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:43:02,943 - INFO -  * Restarting with stat
+2026-06-11 17:43:04,335 - WARNING -  * Debugger is active!
+2026-06-11 17:43:04,340 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:43:36,676 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:43:36,769 - INFO -  * Restarting with stat
+2026-06-11 17:43:38,846 - WARNING -  * Debugger is active!
+2026-06-11 17:43:38,854 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:44:47,584 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:44:48,207 - INFO -  * Restarting with stat
+2026-06-11 17:44:51,519 - WARNING -  * Debugger is active!
+2026-06-11 17:44:51,524 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:45:08,786 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:45:08,878 - INFO -  * Restarting with stat
+2026-06-11 17:45:10,146 - WARNING -  * Debugger is active!
+2026-06-11 17:45:10,152 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:45:28,342 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:45:28,590 - INFO -  * Restarting with stat
+2026-06-11 17:45:31,082 - WARNING -  * Debugger is active!
+2026-06-11 17:45:31,087 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:47:58,523 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:47:58,643 - INFO -  * Restarting with stat
+2026-06-11 17:48:00,061 - WARNING -  * Debugger is active!
+2026-06-11 17:48:00,066 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:49:26,868 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:49:28,916 - INFO -  * Restarting with stat
+2026-06-11 17:49:30,944 - WARNING -  * Debugger is active!
+2026-06-11 17:49:30,950 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:49:56,214 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:49:56,356 - INFO -  * Restarting with stat
+2026-06-11 17:49:57,740 - WARNING -  * Debugger is active!
+2026-06-11 17:49:57,745 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:50:15,949 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:50:16,044 - INFO -  * Restarting with stat
+2026-06-11 17:50:18,059 - WARNING -  * Debugger is active!
+2026-06-11 17:50:18,063 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:51:50,070 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:51:51,130 - INFO -  * Restarting with stat
+2026-06-11 17:51:52,544 - WARNING -  * Debugger is active!
+2026-06-11 17:51:52,549 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:52:02,722 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:52:02,815 - INFO -  * Restarting with stat
+2026-06-11 17:52:04,907 - WARNING -  * Debugger is active!
+2026-06-11 17:52:04,912 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:52:35,228 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:52:35,391 - INFO -  * Restarting with stat
+2026-06-11 17:52:36,656 - WARNING -  * Debugger is active!
+2026-06-11 17:52:36,661 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:53:07,980 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:53:08,075 - INFO -  * Restarting with stat
+2026-06-11 17:53:10,126 - WARNING -  * Debugger is active!
+2026-06-11 17:53:10,131 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:53:16,215 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:53:17,063 - INFO -  * Restarting with stat
+2026-06-11 17:53:18,308 - WARNING -  * Debugger is active!
+2026-06-11 17:53:18,313 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:54:24,969 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:54:25,281 - INFO -  * Restarting with stat
+2026-06-11 17:54:28,328 - WARNING -  * Debugger is active!
+2026-06-11 17:54:28,332 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:54:41,480 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:54:41,588 - INFO -  * Restarting with stat
+2026-06-11 17:54:42,940 - WARNING -  * Debugger is active!
+2026-06-11 17:54:42,946 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:54:58,115 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:54:59,234 - INFO -  * Restarting with stat
+2026-06-11 17:55:02,941 - WARNING -  * Debugger is active!
+2026-06-11 17:55:02,946 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:55:09,036 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:55:09,166 - INFO -  * Restarting with stat
+2026-06-11 17:55:10,448 - WARNING -  * Debugger is active!
+2026-06-11 17:55:10,453 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:56:01,979 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:56:02,129 - INFO -  * Restarting with stat
+2026-06-11 17:56:04,180 - WARNING -  * Debugger is active!
+2026-06-11 17:56:04,185 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:56:24,412 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:56:24,504 - INFO -  * Restarting with stat
+2026-06-11 17:56:25,941 - WARNING -  * Debugger is active!
+2026-06-11 17:56:25,946 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:56:44,145 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:56:45,053 - INFO -  * Restarting with stat
+2026-06-11 17:56:47,130 - WARNING -  * Debugger is active!
+2026-06-11 17:56:47,135 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:57:06,342 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:57:06,461 - INFO -  * Restarting with stat
+2026-06-11 17:57:07,771 - WARNING -  * Debugger is active!
+2026-06-11 17:57:07,777 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:57:36,112 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:57:36,579 - INFO -  * Restarting with stat
+2026-06-11 17:57:39,571 - WARNING -  * Debugger is active!
+2026-06-11 17:57:39,577 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:57:54,760 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:57:54,936 - INFO -  * Restarting with stat
+2026-06-11 17:57:56,286 - WARNING -  * Debugger is active!
+2026-06-11 17:57:56,291 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:58:35,685 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:58:35,782 - INFO -  * Restarting with stat
+2026-06-11 17:58:37,826 - WARNING -  * Debugger is active!
+2026-06-11 17:58:37,832 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:59:11,171 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:59:11,273 - INFO -  * Restarting with stat
+2026-06-11 17:59:12,909 - WARNING -  * Debugger is active!
+2026-06-11 17:59:12,914 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:59:29,104 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:59:29,519 - INFO -  * Restarting with stat
+2026-06-11 17:59:32,528 - WARNING -  * Debugger is active!
+2026-06-11 17:59:32,534 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 17:59:37,610 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 17:59:37,735 - INFO -  * Restarting with stat
+2026-06-11 17:59:39,035 - WARNING -  * Debugger is active!
+2026-06-11 17:59:39,041 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 18:00:26,500 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 18:00:26,697 - INFO -  * Restarting with stat
+2026-06-11 18:00:29,937 - WARNING -  * Debugger is active!
+2026-06-11 18:00:29,942 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 18:01:09,345 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 18:01:09,547 - INFO -  * Restarting with stat
+2026-06-11 18:01:10,804 - WARNING -  * Debugger is active!
+2026-06-11 18:01:10,810 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 18:01:27,993 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 18:01:28,300 - INFO -  * Restarting with stat
+2026-06-11 18:01:30,397 - WARNING -  * Debugger is active!
+2026-06-11 18:01:30,403 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 19:52:19,129 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.51.42:5000
+2026-06-11 19:52:19,129 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-11 19:52:19,132 - INFO -  * Restarting with stat
+2026-06-11 19:52:20,396 - WARNING -  * Debugger is active!
+2026-06-11 19:52:20,402 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 19:53:30,055 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 19:53:30,620 - INFO -  * Restarting with stat
+2026-06-11 19:53:32,713 - WARNING -  * Debugger is active!
+2026-06-11 19:53:32,718 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 19:53:41,844 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 19:53:41,979 - INFO -  * Restarting with stat
+2026-06-11 19:53:43,454 - WARNING -  * Debugger is active!
+2026-06-11 19:53:43,460 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 19:54:00,733 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 19:54:01,540 - INFO -  * Restarting with stat
+2026-06-11 19:54:04,579 - WARNING -  * Debugger is active!
+2026-06-11 19:54:04,584 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 20:09:30,040 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 20:09:30,421 - INFO -  * Restarting with stat
+2026-06-11 20:09:31,977 - WARNING -  * Debugger is active!
+2026-06-11 20:09:31,982 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 20:09:49,199 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 20:09:49,557 - INFO -  * Restarting with stat
+2026-06-11 20:09:52,699 - WARNING -  * Debugger is active!
+2026-06-11 20:09:52,710 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 20:10:53,445 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 20:10:53,711 - INFO -  * Restarting with stat
+2026-06-11 20:10:55,196 - WARNING -  * Debugger is active!
+2026-06-11 20:10:55,202 - INFO -  * Debugger PIN: 913-520-686
+2026-06-11 20:13:25,884 - INFO -  * Detected change in 'C:\\Users\\ESS\\Desktop\\PaymentAPI\\test.py', reloading
+2026-06-11 20:13:26,061 - INFO -  * Restarting with stat
+2026-06-11 20:13:28,237 - WARNING -  * Debugger is active!
+2026-06-11 20:13:28,243 - INFO -  * Debugger PIN: 913-520-686
